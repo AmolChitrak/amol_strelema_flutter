@@ -1,0 +1,424 @@
+{
+  "clients": [
+    {
+      "id": "client_siddharth_shirole",
+      "name": "Siddharth Shirole",
+      "constituency": "Shivajinagar",
+      "region": "Pune",
+      "designation": "MLA — Shivajinagar Assembly",
+      "avatarInitials": "SS",
+      "totalVoters": 298450,
+      "totalBooths": 284,
+      "voterOutreachPercent": 78.4,
+      "grievancesResolved": 412,
+      "grievancesPending": 64,
+      "sentiment": {
+        "positive": 64,
+        "neutral": 23,
+        "negative": 13
+      },
+      "wards": [
+        {
+          "id": "ward_sn_01",
+          "name": "Ward 12 — Shivajinagar Gaothan",
+          "boothCount": 58,
+          "outreachPercent": 82.5,
+          "resolvedCount": 108,
+          "pendingCount": 14,
+          "dominantSentiment": "positive",
+          "topIssue": "Water Supply"
+        },
+        {
+          "id": "ward_sn_02",
+          "name": "Ward 14 — Model Colony & Gokhalenagar",
+          "boothCount": 76,
+          "outreachPercent": 79.1,
+          "resolvedCount": 115,
+          "pendingCount": 19,
+          "dominantSentiment": "positive",
+          "topIssue": "Roads & Drainage"
+        },
+        {
+          "id": "ward_sn_03",
+          "name": "Ward 07 — Wakdewadi & Khadki",
+          "boothCount": 72,
+          "outreachPercent": 74.0,
+          "resolvedCount": 94,
+          "pendingCount": 21,
+          "dominantSentiment": "neutral",
+          "topIssue": "Sanitation"
+        },
+        {
+          "id": "ward_sn_04",
+          "name": "Ward 08 — Aundh & Bopodi",
+          "boothCount": 78,
+          "outreachPercent": 78.2,
+          "resolvedCount": 95,
+          "pendingCount": 10,
+          "dominantSentiment": "positive",
+          "topIssue": "Street Lights"
+        }
+      ]
+    },
+    {
+      "id": "client_rahul_kalate",
+      "name": "Rahul Kalate",
+      "constituency": "Chinchwad",
+      "region": "PCMC, Pune",
+      "designation": "Constituency Leader — Chinchwad",
+      "avatarInitials": "RK",
+      "totalVoters": 564200,
+      "totalBooths": 512,
+      "voterOutreachPercent": 72.6,
+      "grievancesResolved": 538,
+      "grievancesPending": 112,
+      "sentiment": {
+        "positive": 57,
+        "neutral": 26,
+        "negative": 17
+      },
+      "wards": [
+        {
+          "id": "ward_ch_01",
+          "name": "Ward 25 — Wakad & Tathawade",
+          "boothCount": 142,
+          "outreachPercent": 76.4,
+          "resolvedCount": 165,
+          "pendingCount": 34,
+          "dominantSentiment": "positive",
+          "topIssue": "Water Supply"
+        },
+        {
+          "id": "ward_ch_02",
+          "name": "Ward 24 — Thergaon & Rahatani",
+          "boothCount": 128,
+          "outreachPercent": 71.2,
+          "resolvedCount": 134,
+          "pendingCount": 29,
+          "dominantSentiment": "neutral",
+          "topIssue": "Roads & Drainage"
+        },
+        {
+          "id": "ward_ch_03",
+          "name": "Ward 26 — Pimple Saudagar",
+          "boothCount": 132,
+          "outreachPercent": 74.8,
+          "resolvedCount": 148,
+          "pendingCount": 22,
+          "dominantSentiment": "positive",
+          "topIssue": "Public Safety"
+        },
+        {
+          "id": "ward_ch_04",
+          "name": "Ward 28 — Pimple Gurav & Sangvi",
+          "boothCount": 110,
+          "outreachPercent": 67.5,
+          "resolvedCount": 91,
+          "pendingCount": 27,
+          "dominantSentiment": "negative",
+          "topIssue": "Sanitation"
+        }
+      ]
+    },
+    {
+      "id": "client_atul_bhosale",
+      "name": "Atul Bhosale",
+      "constituency": "Karad South",
+      "region": "Satara",
+      "designation": "MLA — Karad South Assembly",
+      "avatarInitials": "AB",
+      "totalVoters": 312800,
+      "totalBooths": 328,
+      "voterOutreachPercent": 81.2,
+      "grievancesResolved": 389,
+      "grievancesPending": 48,
+      "sentiment": {
+        "positive": 68,
+        "neutral": 21,
+        "negative": 11
+      },
+      "wards": [
+        {
+          "id": "ward_ks_01",
+          "name": "Karad Municipal Central",
+          "boothCount": 92,
+          "outreachPercent": 84.0,
+          "resolvedCount": 122,
+          "pendingCount": 11,
+          "dominantSentiment": "positive",
+          "topIssue": "Healthcare"
+        },
+        {
+          "id": "ward_ks_02",
+          "name": "Malkapur Urban Cluster",
+          "boothCount": 84,
+          "outreachPercent": 82.6,
+          "resolvedCount": 104,
+          "pendingCount": 13,
+          "dominantSentiment": "positive",
+          "topIssue": "Water Supply"
+        },
+        {
+          "id": "ward_ks_03",
+          "name": "Rethare & Shenoli Circle",
+          "boothCount": 78,
+          "outreachPercent": 78.9,
+          "resolvedCount": 88,
+          "pendingCount": 14,
+          "dominantSentiment": "neutral",
+          "topIssue": "Electricity"
+        },
+        {
+          "id": "ward_ks_04",
+          "name": "Kale & Kole Rural Belt",
+          "boothCount": 74,
+          "outreachPercent": 79.0,
+          "resolvedCount": 75,
+          "pendingCount": 10,
+          "dominantSentiment": "positive",
+          "topIssue": "Roads & Drainage"
+        }
+      ]
+    },
+    {
+      "id": "client_pankaj_bhoyar",
+      "name": "Pankaj Bhoyar",
+      "constituency": "Wardha",
+      "region": "Vidarbha",
+      "designation": "MLA — Wardha Assembly",
+      "avatarInitials": "PB",
+      "totalVoters": 304600,
+      "totalBooths": 334,
+      "voterOutreachPercent": 76.9,
+      "grievancesResolved": 356,
+      "grievancesPending": 59,
+      "sentiment": {
+        "positive": 61,
+        "neutral": 25,
+        "negative": 14
+      },
+      "wards": [
+        {
+          "id": "ward_wd_01",
+          "name": "Wardha Town — Civil Lines",
+          "boothCount": 94,
+          "outreachPercent": 81.3,
+          "resolvedCount": 112,
+          "pendingCount": 15,
+          "dominantSentiment": "positive",
+          "topIssue": "Water Supply"
+        },
+        {
+          "id": "ward_wd_02",
+          "name": "Sevagram & Nalwadi Zone",
+          "boothCount": 82,
+          "outreachPercent": 77.4,
+          "resolvedCount": 91,
+          "pendingCount": 14,
+          "dominantSentiment": "positive",
+          "topIssue": "Healthcare"
+        },
+        {
+          "id": "ward_wd_03",
+          "name": "Seloo & Bor Dam Belt",
+          "boothCount": 86,
+          "outreachPercent": 73.1,
+          "resolvedCount": 82,
+          "pendingCount": 18,
+          "dominantSentiment": "neutral",
+          "topIssue": "Electricity"
+        },
+        {
+          "id": "ward_wd_04",
+          "name": "Pipri & Borgaon Meghe",
+          "boothCount": 72,
+          "outreachPercent": 74.8,
+          "resolvedCount": 71,
+          "pendingCount": 12,
+          "dominantSentiment": "neutral",
+          "topIssue": "Roads & Drainage"
+        }
+      ]
+    },
+    {
+      "id": "client_pratap_adsul",
+      "name": "Pratap Adsul",
+      "constituency": "Daryapur",
+      "region": "Amravati",
+      "designation": "Constituency Leader — Daryapur",
+      "avatarInitials": "PA",
+      "totalVoters": 286900,
+      "totalBooths": 318,
+      "voterOutreachPercent": 69.8,
+      "grievancesResolved": 294,
+      "grievancesPending": 86,
+      "sentiment": {
+        "positive": 54,
+        "neutral": 28,
+        "negative": 18
+      },
+      "wards": [
+        {
+          "id": "ward_dr_01",
+          "name": "Daryapur Municipal Council",
+          "boothCount": 88,
+          "outreachPercent": 74.2,
+          "resolvedCount": 96,
+          "pendingCount": 21,
+          "dominantSentiment": "positive",
+          "topIssue": "Water Supply"
+        },
+        {
+          "id": "ward_dr_02",
+          "name": "Anjangaon Surji Cluster",
+          "boothCount": 82,
+          "outreachPercent": 70.5,
+          "resolvedCount": 78,
+          "pendingCount": 24,
+          "dominantSentiment": "neutral",
+          "topIssue": "Roads & Drainage"
+        },
+        {
+          "id": "ward_dr_03",
+          "name": "Khallar & Yeoda Circle",
+          "boothCount": 76,
+          "outreachPercent": 66.1,
+          "resolvedCount": 64,
+          "pendingCount": 23,
+          "dominantSentiment": "negative",
+          "topIssue": "Electricity"
+        },
+        {
+          "id": "ward_dr_04",
+          "name": "Bhatkuli Border Belt",
+          "boothCount": 72,
+          "outreachPercent": 67.8,
+          "resolvedCount": 56,
+          "pendingCount": 18,
+          "dominantSentiment": "neutral",
+          "topIssue": "Healthcare"
+        }
+      ]
+    },
+    {
+      "id": "client_shambhuraj_desai",
+      "name": "Shambhuraj Desai",
+      "constituency": "Patan",
+      "region": "Satara",
+      "designation": "MLA — Patan Assembly",
+      "avatarInitials": "SD",
+      "totalVoters": 308500,
+      "totalBooths": 362,
+      "voterOutreachPercent": 83.5,
+      "grievancesResolved": 445,
+      "grievancesPending": 42,
+      "sentiment": {
+        "positive": 71,
+        "neutral": 19,
+        "negative": 10
+      },
+      "wards": [
+        {
+          "id": "ward_pt_01",
+          "name": "Patan Nagar Panchayat",
+          "boothCount": 98,
+          "outreachPercent": 86.2,
+          "resolvedCount": 134,
+          "pendingCount": 9,
+          "dominantSentiment": "positive",
+          "topIssue": "Water Supply"
+        },
+        {
+          "id": "ward_pt_02",
+          "name": "Koynanagar & Helwak Belt",
+          "boothCount": 92,
+          "outreachPercent": 82.4,
+          "resolvedCount": 112,
+          "pendingCount": 11,
+          "dominantSentiment": "positive",
+          "topIssue": "Roads & Drainage"
+        },
+        {
+          "id": "ward_pt_03",
+          "name": "Dhebewadi & Marul Haveli",
+          "boothCount": 88,
+          "outreachPercent": 81.8,
+          "resolvedCount": 105,
+          "pendingCount": 12,
+          "dominantSentiment": "positive",
+          "topIssue": "Healthcare"
+        },
+        {
+          "id": "ward_pt_04",
+          "name": "Tarale & Chaphal Zone",
+          "boothCount": 84,
+          "outreachPercent": 83.1,
+          "resolvedCount": 94,
+          "pendingCount": 10,
+          "dominantSentiment": "neutral",
+          "topIssue": "Street Lights"
+        }
+      ]
+    },
+    {
+      "id": "client_ravindra_chavan",
+      "name": "Ravindra Chavan",
+      "constituency": "Dombivli",
+      "region": "Thane / MMR",
+      "designation": "MLA — Dombivli Assembly",
+      "avatarInitials": "RC",
+      "totalVoters": 342700,
+      "totalBooths": 310,
+      "voterOutreachPercent": 79.6,
+      "grievancesResolved": 476,
+      "grievancesPending": 71,
+      "sentiment": {
+        "positive": 63,
+        "neutral": 24,
+        "negative": 13
+      },
+      "wards": [
+        {
+          "id": "ward_dm_01",
+          "name": "Dombivli East — Phadke Road & Tilak Nagar",
+          "boothCount": 86,
+          "outreachPercent": 83.4,
+          "resolvedCount": 142,
+          "pendingCount": 16,
+          "dominantSentiment": "positive",
+          "topIssue": "Roads & Drainage"
+        },
+        {
+          "id": "ward_dm_02",
+          "name": "Dombivli West — Shastri Nagar & Vishnu Nagar",
+          "boothCount": 80,
+          "outreachPercent": 79.8,
+          "resolvedCount": 124,
+          "pendingCount": 18,
+          "dominantSentiment": "positive",
+          "topIssue": "Water Supply"
+        },
+        {
+          "id": "ward_dm_03",
+          "name": "MIDC & Pendse Nagar",
+          "boothCount": 74,
+          "outreachPercent": 76.2,
+          "resolvedCount": 108,
+          "pendingCount": 21,
+          "dominantSentiment": "neutral",
+          "topIssue": "Sanitation"
+        },
+        {
+          "id": "ward_dm_04",
+          "name": "Thakurli & Chole Gaon",
+          "boothCount": 70,
+          "outreachPercent": 78.5,
+          "resolvedCount": 102,
+          "pendingCount": 16,
+          "dominantSentiment": "positive",
+          "topIssue": "Public Safety"
+        }
+      ]
+    }
+  ]
+}
